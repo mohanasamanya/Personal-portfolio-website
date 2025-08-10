@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education</title>
+    <style>
+        body {
+            margin: 0;
+            background-color: #f6ebf9;
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        /* Page heading */
+        .page-title {
+            text-align: center;
+            font-size: 3rem;
+            margin-top: 40px;
+            letter-spacing: 2px;
+        }
+
+        /* Horizontal container */
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: stretch; /* Make all same height */
+            gap: 30px;
+            padding: 40px;
+            max-width: 1400px;
+            margin: 50px auto;
+        }
+
+        /* Education boxes */
+        .section {
+            background-color: #faf7fb;
+            flex: 1; /* Equal width for all */
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            font-size: 1.5em;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            min-height: 400px; /* Taller boxes */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        /* Hover animation */
+        .section:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+        }
+
+        /* Section titles */
+        .section h1 {
+            font-size: 2.5rem;
+            color: #444;
+            margin-bottom: 20px;
+        }
+
+        /* List styles */
+        .section ul {
+            list-style: none;
+            padding: 0;
+            font-size: 1.3rem;
+        }
+
+        .section li {
+            margin: 15px 0;
+            padding: 10px;
+            background: rgba(255, 255, 255, 0.7);
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="page-title">EDUCATION</h1>
+    <div class="container">
+        <div class="section">
+            <h1>Schooling</h1>
+            <ul>
+                <li>VS St Johns Hr Sec School</li>
+                <li>Percentage: 95.6%</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h1>Intermediate</h1>
+            <ul>
+                <li>Resonance Jr College</li>
+                <li>Percentage: 96.7%</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h1>Degree</h1>
+            <ul>
+                <li>SRM University AP</li>
+                <li>CGPA: 8.44</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
